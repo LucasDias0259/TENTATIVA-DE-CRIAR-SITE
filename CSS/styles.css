@@ -4,21 +4,23 @@ body{
     text-align: center;
     padding: 30px 15px;
     background-color: #f4f4f4;
+
     /*
     paddin-top: 10px
     padding-left:10px
     padding-bottom:10px
-    padding-right:10px
+    padding-right:10px 
 */
 }
 
 img{
     background-color: black;
+    align-items: center;
     padding: 0px;
     width: 200px;
     height: 200px;
     border-radius: 50%;
-    object-fit: cover;    
+    object-fit: cover; 
     display: block;
     
 }
